@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Pipe constructor/textures/Pipe_D.png",
+    "assetName": "Pipe_D",
+    "assetId": "6924e2dfb37ff0d784df2b36",
+    "datasetId": "6082d52b-0536-44fb-95c9-8ab075732c7c",
+    "projectId": "6f2cb882-9d47-4896-ad6f-25ceba6c86cc",
+    "organizationId": "6872789603571",
+    "versionId": "82b45241-897d-43fb-a39f-0f651326167a",
+    "sequenceNumber": 1,
+    "updated": "2025-11-24T22:57:40.5160000Z",
+    "timestamp": 1611468207,
+    "checksum": "a7fd9b79ac7685718560048342d0741f",
+    "metaFileChecksum": "5b924aac3bf29790e4ee369008bc90d4",
+    "metaFileTimestamp": 1763994398,
+    "unityGUID": "180dd8dea970d584e98c929f820b8faf"
+}

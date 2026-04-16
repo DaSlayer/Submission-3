@@ -1,0 +1,20 @@
+{
+    "serializationVersion": [
+        4,
+        0
+    ],
+    "path": "Pipe constructor/Materials/Pipe_D.mat",
+    "assetName": "Pipe_D",
+    "assetId": "6924e2de0d1c32e07dd06ecc",
+    "datasetId": "233130bd-f6a7-4494-aca0-0670b6a638ab",
+    "projectId": "6f2cb882-9d47-4896-ad6f-25ceba6c86cc",
+    "organizationId": "6872789603571",
+    "versionId": "d37ebec7-fd33-4e91-a37b-1b4181e77bb1",
+    "sequenceNumber": 1,
+    "updated": "2025-11-24T22:57:40.8380000Z",
+    "timestamp": 1611468208,
+    "checksum": "d19c2319d844896997671e85df0c3238",
+    "metaFileChecksum": "25ad379d1af8374b4e2cca9d7bd8b014",
+    "metaFileTimestamp": 1763994398,
+    "unityGUID": "4a7ed7c1c66a53247b8cee72af84b173"
+}
